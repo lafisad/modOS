@@ -1,0 +1,67 @@
+{
+  "name": "modScript",
+  "scopeName": "source.modscript",
+  "fileTypes": ["msl"],
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#keywords" },
+    { "include": "#numbers" },
+    { "include": "#strings" },
+    { "include": "#operators" },
+    { "include": "#tags" }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.line.double-slash.modscript",
+          "match": "//.*$"
+        }
+      ]
+    },
+    "keywords": {
+      "patterns": [
+        {
+          "name": "keyword.modscript",
+          "match": "\\b(TYPE|LONGNAME|DESC|ATHR|VERS|CTGR|SHRTNAME|SETLOOP|IN|FIND|FROM|GET|PUSH)\\b"
+        }
+      ]
+    },
+    "numbers": {
+      "patterns": [
+        {
+          "name": "constant.numeric.modscript",
+          "match": "\\b\\d+\\b"
+        }
+      ]
+    },
+    "strings": {
+      "patterns": [
+        {
+          "name": "string.quoted.single.modscript",
+          "match": "'[^']*'"
+        }
+      ]
+    },
+    "operators": {
+      "patterns": [
+        {
+          "name": "keyword.operator.modscript",
+          "match": "[=->|\\[\\]@]"
+        }
+      ]
+    },
+    "tags": {
+      "patterns": [
+        {
+          "name": "entity.name.tag.modscript",
+          "match": "^=\\d+"
+        },
+        {
+          "name": "entity.name.tag.modscript",
+          "match": "^>\\[.*?\\]"
+        }
+      ]
+    }
+  }
+}
